@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Resume Analysis</title>
+</head>
+<body>
+
+<h1>Resume Analysis Result</h1>
+
+<h2>Name: {{ name }}</h2>
+<h3>Email: {{ email }}</h3>
+<h3>Phone: {{ phone }}</h3>
+
+<h3>Resume Score: {{ score }}/100</h3>
+
+<h2>Skills</h2>
+<ul>
+    {% for skill in skills %}
+    <li>{{ skill }}</li>
+    {% endfor %}
+</ul>
+
+<h2>Missing Skills</h2>
+<ul>
+    {% for skill in missing %}
+    <li>{{ skill }}</li>
+    {% endfor %}
+</ul>
+
+<h2>Recommended Projects</h2>
+<ul>
+    {% for project in projects %}
+    <li>{{ project }}</li>
+    {% endfor %}
+</ul>
+
+<h2>Study Roadmap</h2>
+<ul>
+    {% for item in roadmap %}
+    <li>{{ item }}</li>
+    {% endfor %}
+</ul>
+
+</body>
+</html>
